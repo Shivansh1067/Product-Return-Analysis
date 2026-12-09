@@ -101,7 +101,7 @@ Product-Return-Analysis/
 
 ```bash
 # 1. Clone the repository & install Python dependencies
-git clone https://github.com/<your-username>/Product-Return-Analysis.git
+git clone https://github.com/Shivansh1067/Product-Return-Analysis.git
 cd Product-Return-Analysis
 pip install -r requirements.txt
 
