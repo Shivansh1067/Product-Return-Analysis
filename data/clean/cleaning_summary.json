@@ -1,0 +1,19 @@
+{
+  "row_counts": {
+    "customers": 3000,
+    "products": 345,
+    "orders": 14000,
+    "order_items": 29671,
+    "returns": 2433
+  },
+  "merged_rows": 29671,
+  "orphan_returns": 0,
+  "partial_returns": 368,
+  "over_returns": 0,
+  "multi_item_return_orders": 203,
+  "repeat_return_customers": 583,
+  "damaged_but_restocked": 366,
+  "total_units_ordered": 41784,
+  "total_units_returned": 2882,
+  "item_return_rate_pct": 6.8974
+}

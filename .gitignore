@@ -1,0 +1,28 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw & derived CSV dataset files (excluded per Prime Levels dataset licensing;
+# place downloaded CSVs in data/raw/ locally and run python/data_cleaning.py)
+data/raw/*.csv
+data/clean/*.csv
+
+# Oracle SQL*Loader runtime logs & bad files
+sql/logs/*.log
+sql/logs/*.bad
+sql/logs/*.dsc
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+~$*.docx
+~$*.xlsx

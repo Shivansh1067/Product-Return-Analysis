@@ -1,0 +1,73 @@
+// =============================================================================
+// DAX_Measures.dax
+// P8 / P9 — Power BI Desktop Measures for Product Returns & Refund Analysis
+// Table Grain Rules:
+//   - Use 'order_items' for product/unit ordered measures.
+//   - Use 'returns' for returned units, return events, and refund USD.
+//   - Use 'orders' for order-level counts only (never sum with order_items).
+// =============================================================================
+
+Total Units Ordered =
+SUM ( order_items[quantity] )
+
+Delivered Units Ordered =
+CALCULATE (
+    SUM ( order_items[quantity] ),
+    orders[order_status] = "Delivered"
+)
+
+Total Units Returned =
+SUM ( returns[quantity_returned] )
+
+Net Units Retained =
+[Total Units Ordered] - [Total Units Returned]
+
+Item Return Rate % =
+DIVIDE ( [Total Units Returned], [Total Units Ordered], 0 ) * 100
+
+Delivered Item Return Rate % =
+DIVIDE ( [Total Units Returned], [Delivered Units Ordered], 0 ) * 100
+
+Total Return Events =
+COUNTROWS ( returns )
+
+Total Order Lines =
+COUNTROWS ( order_items )
+
+Line Return Rate % =
+DIVIDE ( [Total Return Events], [Total Order Lines], 0 ) * 100
+
+Total Orders =
+DISTINCTCOUNT ( orders[order_id] )
+
+Orders With Return =
+DISTINCTCOUNT ( returns[order_id] )
+
+Order Return Rate % =
+DIVIDE ( [Orders With Return], [Total Orders], 0 ) * 100
+
+Gross Line Revenue USD =
+SUM ( order_items[line_total_usd] )
+
+Total Refund USD =
+SUM ( returns[refund_amount_usd] )
+
+Refund Rate % =
+DIVIDE ( [Total Refund USD], [Gross Line Revenue USD], 0 ) * 100
+
+Avg Days to Return =
+AVERAGE ( returns[days_to_return] )
+
+Return Reason Share % =
+DIVIDE (
+    [Total Return Events],
+    CALCULATE ( [Total Return Events], ALL ( returns[return_reason] ) ),
+    0
+) * 100
+
+Damaged Yet Restocked Events =
+CALCULATE (
+    COUNTROWS ( returns ),
+    returns[item_condition] = "Damaged",
+    returns[restocked] = "Yes"
+)

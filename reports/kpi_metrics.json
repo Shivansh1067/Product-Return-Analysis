@@ -1,0 +1,1235 @@
+{
+  "overall": {
+    "total_customers": 3000,
+    "total_products": 345,
+    "total_orders": 14000,
+    "delivered_orders": 12030,
+    "orders_with_return": 2223,
+    "total_order_lines": 29671,
+    "total_return_events": 2433,
+    "total_units_ordered": 41784,
+    "delivered_units_ordered": 35994,
+    "total_units_returned": 2882,
+    "net_units_retained": 38902,
+    "item_return_rate_pct": 6.9,
+    "delivered_item_return_rate_pct": 8.01,
+    "line_return_rate_pct": 8.2,
+    "order_return_rate_pct": 15.88,
+    "delivered_order_return_rate_pct": 18.48,
+    "total_line_revenue_usd": 7086398.17,
+    "delivered_line_revenue_usd": 6109150.81,
+    "total_refund_usd": 410427.05,
+    "refund_to_revenue_pct": 5.79,
+    "avg_days_to_return": 15.94,
+    "median_days_to_return": 16.0
+  },
+  "category": [
+    {
+      "category": "Apparel",
+      "products_count": 90,
+      "order_lines": 7804,
+      "units_ordered": 10881,
+      "units_returned": 1435,
+      "return_events": 1214,
+      "revenue_usd": 1072433.35,
+      "refund_usd": 142470.53,
+      "return_rate_pct": 13.19,
+      "refund_rate_pct": 13.28,
+      "share_of_returned_units_pct": 49.79
+    },
+    {
+      "category": "Sports",
+      "products_count": 45,
+      "order_lines": 3924,
+      "units_ordered": 5530,
+      "units_returned": 410,
+      "return_events": 342,
+      "revenue_usd": 1172407.47,
+      "refund_usd": 87195.93,
+      "return_rate_pct": 7.41,
+      "refund_rate_pct": 7.44,
+      "share_of_returned_units_pct": 14.23
+    },
+    {
+      "category": "Home & Kitchen",
+      "products_count": 45,
+      "order_lines": 3859,
+      "units_ordered": 5435,
+      "units_returned": 257,
+      "return_events": 221,
+      "revenue_usd": 623454.39,
+      "refund_usd": 30936.77,
+      "return_rate_pct": 4.73,
+      "refund_rate_pct": 4.96,
+      "share_of_returned_units_pct": 8.92
+    },
+    {
+      "category": "Toys & Games",
+      "products_count": 45,
+      "order_lines": 3870,
+      "units_ordered": 5425,
+      "units_returned": 250,
+      "return_events": 206,
+      "revenue_usd": 327765.41,
+      "refund_usd": 15001.7,
+      "return_rate_pct": 4.61,
+      "refund_rate_pct": 4.58,
+      "share_of_returned_units_pct": 8.67
+    },
+    {
+      "category": "Beauty",
+      "products_count": 45,
+      "order_lines": 3868,
+      "units_ordered": 5494,
+      "units_returned": 218,
+      "return_events": 191,
+      "revenue_usd": 362591.0,
+      "refund_usd": 14046.77,
+      "return_rate_pct": 3.97,
+      "refund_rate_pct": 3.87,
+      "share_of_returned_units_pct": 7.56
+    },
+    {
+      "category": "Electronics",
+      "products_count": 75,
+      "order_lines": 6346,
+      "units_ordered": 9019,
+      "units_returned": 312,
+      "return_events": 259,
+      "revenue_usd": 3527746.55,
+      "refund_usd": 120775.35,
+      "return_rate_pct": 3.46,
+      "refund_rate_pct": 3.42,
+      "share_of_returned_units_pct": 10.83
+    }
+  ],
+  "subcategory": [
+    {
+      "category": "Apparel",
+      "subcategory": "Footwear",
+      "units_ordered": 3044,
+      "units_returned": 414,
+      "return_events": 353,
+      "revenue_usd": 314846.94,
+      "refund_usd": 42489.74,
+      "return_rate_pct": 13.6
+    },
+    {
+      "category": "Apparel",
+      "subcategory": "Dresses",
+      "units_ordered": 2738,
+      "units_returned": 365,
+      "return_events": 303,
+      "revenue_usd": 261348.63,
+      "refund_usd": 36317.77,
+      "return_rate_pct": 13.33
+    },
+    {
+      "category": "Apparel",
+      "subcategory": "Jackets",
+      "units_ordered": 2813,
+      "units_returned": 364,
+      "return_events": 309,
+      "revenue_usd": 289032.68,
+      "refund_usd": 36018.81,
+      "return_rate_pct": 12.94
+    },
+    {
+      "category": "Apparel",
+      "subcategory": "T-Shirts",
+      "units_ordered": 2286,
+      "units_returned": 292,
+      "return_events": 249,
+      "revenue_usd": 207205.1,
+      "refund_usd": 27644.21,
+      "return_rate_pct": 12.77
+    },
+    {
+      "category": "Sports",
+      "subcategory": "Cycling",
+      "units_ordered": 2045,
+      "units_returned": 173,
+      "return_events": 146,
+      "revenue_usd": 431613.54,
+      "refund_usd": 36284.35,
+      "return_rate_pct": 8.46
+    },
+    {
+      "category": "Sports",
+      "subcategory": "Fitness",
+      "units_ordered": 1601,
+      "units_returned": 116,
+      "return_events": 100,
+      "revenue_usd": 362804.64,
+      "refund_usd": 25741.0,
+      "return_rate_pct": 7.25
+    },
+    {
+      "category": "Sports",
+      "subcategory": "Outdoor",
+      "units_ordered": 1884,
+      "units_returned": 121,
+      "return_events": 96,
+      "revenue_usd": 377989.29,
+      "refund_usd": 25170.58,
+      "return_rate_pct": 6.42
+    },
+    {
+      "category": "Toys & Games",
+      "subcategory": "Board Games",
+      "units_ordered": 2038,
+      "units_returned": 108,
+      "return_events": 83,
+      "revenue_usd": 110378.29,
+      "refund_usd": 5885.46,
+      "return_rate_pct": 5.3
+    },
+    {
+      "category": "Home & Kitchen",
+      "subcategory": "Textiles",
+      "units_ordered": 1533,
+      "units_returned": 81,
+      "return_events": 70,
+      "revenue_usd": 153331.99,
+      "refund_usd": 8524.3,
+      "return_rate_pct": 5.28
+    },
+    {
+      "category": "Home & Kitchen",
+      "subcategory": "Storage",
+      "units_ordered": 1470,
+      "units_returned": 71,
+      "return_events": 62,
+      "revenue_usd": 163471.06,
+      "refund_usd": 8336.6,
+      "return_rate_pct": 4.83
+    },
+    {
+      "category": "Home & Kitchen",
+      "subcategory": "Cookware",
+      "units_ordered": 1220,
+      "units_returned": 56,
+      "return_events": 46,
+      "revenue_usd": 165168.37,
+      "refund_usd": 8060.95,
+      "return_rate_pct": 4.59
+    },
+    {
+      "category": "Toys & Games",
+      "subcategory": "Building Sets",
+      "units_ordered": 1437,
+      "units_returned": 61,
+      "return_events": 55,
+      "revenue_usd": 94547.08,
+      "refund_usd": 4064.67,
+      "return_rate_pct": 4.24
+    },
+    {
+      "category": "Toys & Games",
+      "subcategory": "Plush",
+      "units_ordered": 1950,
+      "units_returned": 81,
+      "return_events": 68,
+      "revenue_usd": 122840.04,
+      "refund_usd": 5051.57,
+      "return_rate_pct": 4.15
+    },
+    {
+      "category": "Electronics",
+      "subcategory": "Accessories",
+      "units_ordered": 1652,
+      "units_returned": 68,
+      "return_events": 54,
+      "revenue_usd": 654538.92,
+      "refund_usd": 26455.93,
+      "return_rate_pct": 4.12
+    },
+    {
+      "category": "Home & Kitchen",
+      "subcategory": "Lighting",
+      "units_ordered": 1212,
+      "units_returned": 49,
+      "return_events": 43,
+      "revenue_usd": 141482.97,
+      "refund_usd": 6014.92,
+      "return_rate_pct": 4.04
+    },
+    {
+      "category": "Beauty",
+      "subcategory": "Fragrance",
+      "units_ordered": 2282,
+      "units_returned": 92,
+      "return_events": 80,
+      "revenue_usd": 150071.09,
+      "refund_usd": 6080.92,
+      "return_rate_pct": 4.03
+    },
+    {
+      "category": "Beauty",
+      "subcategory": "Skincare",
+      "units_ordered": 1897,
+      "units_returned": 76,
+      "return_events": 66,
+      "revenue_usd": 126407.04,
+      "refund_usd": 4435.39,
+      "return_rate_pct": 4.01
+    },
+    {
+      "category": "Electronics",
+      "subcategory": "Headphones",
+      "units_ordered": 1848,
+      "units_returned": 72,
+      "return_events": 59,
+      "revenue_usd": 672910.69,
+      "refund_usd": 23769.84,
+      "return_rate_pct": 3.9
+    },
+    {
+      "category": "Beauty",
+      "subcategory": "Haircare",
+      "units_ordered": 1315,
+      "units_returned": 50,
+      "return_events": 45,
+      "revenue_usd": 86112.87,
+      "refund_usd": 3530.46,
+      "return_rate_pct": 3.8
+    },
+    {
+      "category": "Electronics",
+      "subcategory": "Cameras",
+      "units_ordered": 2967,
+      "units_returned": 105,
+      "return_events": 88,
+      "revenue_usd": 1149256.06,
+      "refund_usd": 41685.13,
+      "return_rate_pct": 3.54
+    },
+    {
+      "category": "Electronics",
+      "subcategory": "Wearables",
+      "units_ordered": 2552,
+      "units_returned": 67,
+      "return_events": 58,
+      "revenue_usd": 1051040.88,
+      "refund_usd": 28864.45,
+      "return_rate_pct": 2.63
+    }
+  ],
+  "top10_products": [
+    {
+      "product_id": "PRD-0062",
+      "product_name": "Marlowe Dresse 0062",
+      "category": "Apparel",
+      "subcategory": "Dresses",
+      "brand": "Marlowe",
+      "order_lines": 98,
+      "units_ordered": 136,
+      "units_returned": 30,
+      "return_events": 25,
+      "revenue_usd": 22346.85,
+      "refund_usd": 4988.7,
+      "return_rate_pct": 22.06
+    },
+    {
+      "product_id": "PRD-0028",
+      "product_name": "Solstice Footwear 0028",
+      "category": "Apparel",
+      "subcategory": "Footwear",
+      "brand": "Brightfold",
+      "order_lines": 84,
+      "units_ordered": 126,
+      "units_returned": 26,
+      "return_events": 19,
+      "revenue_usd": 13105.34,
+      "refund_usd": 2585.63,
+      "return_rate_pct": 20.63
+    },
+    {
+      "product_id": "PRD-0057",
+      "product_name": "Tanuki Dresse 0057",
+      "category": "Apparel",
+      "subcategory": "Dresses",
+      "brand": "Marlowe",
+      "order_lines": 76,
+      "units_ordered": 102,
+      "units_returned": 21,
+      "return_events": 16,
+      "revenue_usd": 13533.44,
+      "refund_usd": 2814.32,
+      "return_rate_pct": 20.59
+    },
+    {
+      "product_id": "PRD-0068",
+      "product_name": "Tanuki T-Shirt 0068",
+      "category": "Apparel",
+      "subcategory": "T-Shirts",
+      "brand": "Solstice",
+      "order_lines": 86,
+      "units_ordered": 120,
+      "units_returned": 24,
+      "return_events": 21,
+      "revenue_usd": 7403.13,
+      "refund_usd": 1495.21,
+      "return_rate_pct": 20.0
+    },
+    {
+      "product_id": "PRD-0039",
+      "product_name": "Northline Dresse 0039",
+      "category": "Apparel",
+      "subcategory": "Dresses",
+      "brand": "Auralis",
+      "order_lines": 85,
+      "units_ordered": 116,
+      "units_returned": 23,
+      "return_events": 18,
+      "revenue_usd": 15588.67,
+      "refund_usd": 2941.53,
+      "return_rate_pct": 19.83
+    },
+    {
+      "product_id": "PRD-0015",
+      "product_name": "Corvid T-Shirt 0015",
+      "category": "Apparel",
+      "subcategory": "T-Shirts",
+      "brand": "Vantia",
+      "order_lines": 98,
+      "units_ordered": 133,
+      "units_returned": 26,
+      "return_events": 22,
+      "revenue_usd": 21268.31,
+      "refund_usd": 4356.96,
+      "return_rate_pct": 19.55
+    },
+    {
+      "product_id": "PRD-0008",
+      "product_name": "Vantia Footwear 0008",
+      "category": "Apparel",
+      "subcategory": "Footwear",
+      "brand": "Kestrel",
+      "order_lines": 80,
+      "units_ordered": 104,
+      "units_returned": 20,
+      "return_events": 17,
+      "revenue_usd": 10685.94,
+      "refund_usd": 2099.82,
+      "return_rate_pct": 19.23
+    },
+    {
+      "product_id": "PRD-0036",
+      "product_name": "Marlowe Jacket 0036",
+      "category": "Apparel",
+      "subcategory": "Jackets",
+      "brand": "Marlowe",
+      "order_lines": 87,
+      "units_ordered": 127,
+      "units_returned": 24,
+      "return_events": 17,
+      "revenue_usd": 9069.42,
+      "refund_usd": 1685.4,
+      "return_rate_pct": 18.9
+    },
+    {
+      "product_id": "PRD-0078",
+      "product_name": "Kestrel Dresse 0078",
+      "category": "Apparel",
+      "subcategory": "Dresses",
+      "brand": "Solstice",
+      "order_lines": 73,
+      "units_ordered": 110,
+      "units_returned": 20,
+      "return_events": 13,
+      "revenue_usd": 7635.88,
+      "refund_usd": 1405.61,
+      "return_rate_pct": 18.18
+    },
+    {
+      "product_id": "PRD-0037",
+      "product_name": "Tanuki Dresse 0037",
+      "category": "Apparel",
+      "subcategory": "Dresses",
+      "brand": "Corvid",
+      "order_lines": 81,
+      "units_ordered": 117,
+      "units_returned": 21,
+      "return_events": 15,
+      "revenue_usd": 10768.95,
+      "refund_usd": 1974.34,
+      "return_rate_pct": 17.95
+    }
+  ],
+  "top5_reasons": [
+    {
+      "return_reason": "Wrong size or fit",
+      "return_events": 719,
+      "units_returned": 838,
+      "refund_usd": 116858.82,
+      "avg_days_to_return": 15.78,
+      "rank": 1,
+      "event_share_pct": 29.55,
+      "unit_share_pct": 29.08
+    },
+    {
+      "return_reason": "Not as described",
+      "return_events": 487,
+      "units_returned": 573,
+      "refund_usd": 76883.91,
+      "avg_days_to_return": 16.13,
+      "rank": 2,
+      "event_share_pct": 20.02,
+      "unit_share_pct": 19.88
+    },
+    {
+      "return_reason": "Changed mind",
+      "return_events": 409,
+      "units_returned": 499,
+      "refund_usd": 75326.77,
+      "avg_days_to_return": 15.74,
+      "rank": 3,
+      "event_share_pct": 16.81,
+      "unit_share_pct": 17.31
+    },
+    {
+      "return_reason": "Damaged on arrival",
+      "return_events": 312,
+      "units_returned": 372,
+      "refund_usd": 53315.92,
+      "avg_days_to_return": 15.79,
+      "rank": 4,
+      "event_share_pct": 12.82,
+      "unit_share_pct": 12.91
+    },
+    {
+      "return_reason": "Quality below expectation",
+      "return_events": 302,
+      "units_returned": 361,
+      "refund_usd": 53355.87,
+      "avg_days_to_return": 16.45,
+      "rank": 5,
+      "event_share_pct": 12.41,
+      "unit_share_pct": 12.53
+    }
+  ],
+  "all_reasons": [
+    {
+      "return_reason": "Wrong size or fit",
+      "return_events": 719,
+      "units_returned": 838,
+      "refund_usd": 116858.82,
+      "avg_days_to_return": 15.78,
+      "rank": 1,
+      "event_share_pct": 29.55,
+      "unit_share_pct": 29.08
+    },
+    {
+      "return_reason": "Not as described",
+      "return_events": 487,
+      "units_returned": 573,
+      "refund_usd": 76883.91,
+      "avg_days_to_return": 16.13,
+      "rank": 2,
+      "event_share_pct": 20.02,
+      "unit_share_pct": 19.88
+    },
+    {
+      "return_reason": "Changed mind",
+      "return_events": 409,
+      "units_returned": 499,
+      "refund_usd": 75326.77,
+      "avg_days_to_return": 15.74,
+      "rank": 3,
+      "event_share_pct": 16.81,
+      "unit_share_pct": 17.31
+    },
+    {
+      "return_reason": "Damaged on arrival",
+      "return_events": 312,
+      "units_returned": 372,
+      "refund_usd": 53315.92,
+      "avg_days_to_return": 15.79,
+      "rank": 4,
+      "event_share_pct": 12.82,
+      "unit_share_pct": 12.91
+    },
+    {
+      "return_reason": "Quality below expectation",
+      "return_events": 302,
+      "units_returned": 361,
+      "refund_usd": 53355.87,
+      "avg_days_to_return": 16.45,
+      "rank": 5,
+      "event_share_pct": 12.41,
+      "unit_share_pct": 12.53
+    },
+    {
+      "return_reason": "Late delivery",
+      "return_events": 204,
+      "units_returned": 239,
+      "refund_usd": 34685.76,
+      "avg_days_to_return": 15.99,
+      "rank": 6,
+      "event_share_pct": 8.38,
+      "unit_share_pct": 8.29
+    }
+  ],
+  "monthly_order": [
+    {
+      "order_month": "2024-01",
+      "orders": 155,
+      "units_ordered": 464,
+      "units_returned_cohort": 24,
+      "revenue_usd": 79272.02,
+      "refund_usd_cohort": 3837.19,
+      "cohort_return_rate_pct": 5.17
+    },
+    {
+      "order_month": "2024-02",
+      "orders": 146,
+      "units_ordered": 445,
+      "units_returned_cohort": 17,
+      "revenue_usd": 81608.23,
+      "refund_usd_cohort": 2683.35,
+      "cohort_return_rate_pct": 3.82
+    },
+    {
+      "order_month": "2024-03",
+      "orders": 182,
+      "units_ordered": 562,
+      "units_returned_cohort": 41,
+      "revenue_usd": 95798.86,
+      "refund_usd_cohort": 4374.7,
+      "cohort_return_rate_pct": 7.3
+    },
+    {
+      "order_month": "2024-04",
+      "orders": 210,
+      "units_ordered": 612,
+      "units_returned_cohort": 42,
+      "revenue_usd": 105267.84,
+      "refund_usd_cohort": 5452.51,
+      "cohort_return_rate_pct": 6.86
+    },
+    {
+      "order_month": "2024-05",
+      "orders": 207,
+      "units_ordered": 601,
+      "units_returned_cohort": 44,
+      "revenue_usd": 98534.47,
+      "refund_usd_cohort": 5387.0,
+      "cohort_return_rate_pct": 7.32
+    },
+    {
+      "order_month": "2024-06",
+      "orders": 235,
+      "units_ordered": 712,
+      "units_returned_cohort": 43,
+      "revenue_usd": 120285.16,
+      "refund_usd_cohort": 5433.91,
+      "cohort_return_rate_pct": 6.04
+    },
+    {
+      "order_month": "2024-07",
+      "orders": 233,
+      "units_ordered": 690,
+      "units_returned_cohort": 68,
+      "revenue_usd": 122079.58,
+      "refund_usd_cohort": 11302.35,
+      "cohort_return_rate_pct": 9.86
+    },
+    {
+      "order_month": "2024-08",
+      "orders": 284,
+      "units_ordered": 870,
+      "units_returned_cohort": 50,
+      "revenue_usd": 149062.32,
+      "refund_usd_cohort": 4964.54,
+      "cohort_return_rate_pct": 5.75
+    },
+    {
+      "order_month": "2024-09",
+      "orders": 287,
+      "units_ordered": 823,
+      "units_returned_cohort": 55,
+      "revenue_usd": 131836.57,
+      "refund_usd_cohort": 6942.4,
+      "cohort_return_rate_pct": 6.68
+    },
+    {
+      "order_month": "2024-10",
+      "orders": 335,
+      "units_ordered": 1008,
+      "units_returned_cohort": 56,
+      "revenue_usd": 173348.36,
+      "refund_usd_cohort": 7567.27,
+      "cohort_return_rate_pct": 5.56
+    },
+    {
+      "order_month": "2024-11",
+      "orders": 312,
+      "units_ordered": 882,
+      "units_returned_cohort": 52,
+      "revenue_usd": 146000.12,
+      "refund_usd_cohort": 6104.73,
+      "cohort_return_rate_pct": 5.9
+    },
+    {
+      "order_month": "2024-12",
+      "orders": 404,
+      "units_ordered": 1259,
+      "units_returned_cohort": 86,
+      "revenue_usd": 213315.77,
+      "refund_usd_cohort": 9486.64,
+      "cohort_return_rate_pct": 6.83
+    },
+    {
+      "order_month": "2025-01",
+      "orders": 396,
+      "units_ordered": 1128,
+      "units_returned_cohort": 86,
+      "revenue_usd": 195599.62,
+      "refund_usd_cohort": 10224.4,
+      "cohort_return_rate_pct": 7.62
+    },
+    {
+      "order_month": "2025-02",
+      "orders": 364,
+      "units_ordered": 1120,
+      "units_returned_cohort": 71,
+      "revenue_usd": 189345.24,
+      "refund_usd_cohort": 9644.73,
+      "cohort_return_rate_pct": 6.34
+    },
+    {
+      "order_month": "2025-03",
+      "orders": 449,
+      "units_ordered": 1390,
+      "units_returned_cohort": 107,
+      "revenue_usd": 238359.6,
+      "refund_usd_cohort": 16052.31,
+      "cohort_return_rate_pct": 7.7
+    },
+    {
+      "order_month": "2025-04",
+      "orders": 478,
+      "units_ordered": 1495,
+      "units_returned_cohort": 92,
+      "revenue_usd": 249512.09,
+      "refund_usd_cohort": 13812.02,
+      "cohort_return_rate_pct": 6.15
+    },
+    {
+      "order_month": "2025-05",
+      "orders": 539,
+      "units_ordered": 1521,
+      "units_returned_cohort": 127,
+      "revenue_usd": 248970.37,
+      "refund_usd_cohort": 19178.57,
+      "cohort_return_rate_pct": 8.35
+    },
+    {
+      "order_month": "2025-06",
+      "orders": 532,
+      "units_ordered": 1596,
+      "units_returned_cohort": 114,
+      "revenue_usd": 271628.63,
+      "refund_usd_cohort": 20256.13,
+      "cohort_return_rate_pct": 7.14
+    },
+    {
+      "order_month": "2025-07",
+      "orders": 547,
+      "units_ordered": 1702,
+      "units_returned_cohort": 123,
+      "revenue_usd": 291828.46,
+      "refund_usd_cohort": 16154.45,
+      "cohort_return_rate_pct": 7.23
+    },
+    {
+      "order_month": "2025-08",
+      "orders": 572,
+      "units_ordered": 1746,
+      "units_returned_cohort": 104,
+      "revenue_usd": 305010.86,
+      "refund_usd_cohort": 16422.8,
+      "cohort_return_rate_pct": 5.96
+    },
+    {
+      "order_month": "2025-09",
+      "orders": 616,
+      "units_ordered": 1881,
+      "units_returned_cohort": 128,
+      "revenue_usd": 296461.27,
+      "refund_usd_cohort": 19494.02,
+      "cohort_return_rate_pct": 6.8
+    },
+    {
+      "order_month": "2025-10",
+      "orders": 621,
+      "units_ordered": 1809,
+      "units_returned_cohort": 155,
+      "revenue_usd": 323174.66,
+      "refund_usd_cohort": 22412.97,
+      "cohort_return_rate_pct": 8.57
+    },
+    {
+      "order_month": "2025-11",
+      "orders": 649,
+      "units_ordered": 1877,
+      "units_returned_cohort": 144,
+      "revenue_usd": 309276.03,
+      "refund_usd_cohort": 20396.37,
+      "cohort_return_rate_pct": 7.67
+    },
+    {
+      "order_month": "2025-12",
+      "orders": 696,
+      "units_ordered": 2060,
+      "units_returned_cohort": 127,
+      "revenue_usd": 347636.24,
+      "refund_usd_cohort": 20046.92,
+      "cohort_return_rate_pct": 6.17
+    },
+    {
+      "order_month": "2026-01",
+      "orders": 727,
+      "units_ordered": 2199,
+      "units_returned_cohort": 127,
+      "revenue_usd": 366803.05,
+      "refund_usd_cohort": 16401.39,
+      "cohort_return_rate_pct": 5.78
+    },
+    {
+      "order_month": "2026-02",
+      "orders": 694,
+      "units_ordered": 2078,
+      "units_returned_cohort": 141,
+      "revenue_usd": 352004.23,
+      "refund_usd_cohort": 20735.29,
+      "cohort_return_rate_pct": 6.79
+    },
+    {
+      "order_month": "2026-03",
+      "orders": 769,
+      "units_ordered": 2340,
+      "units_returned_cohort": 197,
+      "revenue_usd": 406735.1,
+      "refund_usd_cohort": 28608.12,
+      "cohort_return_rate_pct": 8.42
+    },
+    {
+      "order_month": "2026-04",
+      "orders": 788,
+      "units_ordered": 2327,
+      "units_returned_cohort": 152,
+      "revenue_usd": 403963.9,
+      "refund_usd_cohort": 22765.88,
+      "cohort_return_rate_pct": 6.53
+    },
+    {
+      "order_month": "2026-05",
+      "orders": 807,
+      "units_ordered": 2316,
+      "units_returned_cohort": 175,
+      "revenue_usd": 387580.19,
+      "refund_usd_cohort": 22505.95,
+      "cohort_return_rate_pct": 7.56
+    },
+    {
+      "order_month": "2026-06",
+      "orders": 766,
+      "units_ordered": 2271,
+      "units_returned_cohort": 134,
+      "revenue_usd": 386099.33,
+      "refund_usd_cohort": 21778.14,
+      "cohort_return_rate_pct": 5.9
+    }
+  ],
+  "monthly_return": [
+    {
+      "return_month": "2024-01",
+      "return_events": 9,
+      "units_returned": 9,
+      "refund_usd": 1442.19
+    },
+    {
+      "return_month": "2024-02",
+      "return_events": 17,
+      "units_returned": 20,
+      "refund_usd": 3405.3
+    },
+    {
+      "return_month": "2024-03",
+      "return_events": 25,
+      "units_returned": 28,
+      "refund_usd": 3273.37
+    },
+    {
+      "return_month": "2024-04",
+      "return_events": 34,
+      "units_returned": 38,
+      "refund_usd": 4609.9
+    },
+    {
+      "return_month": "2024-05",
+      "return_events": 44,
+      "units_returned": 50,
+      "refund_usd": 6803.67
+    },
+    {
+      "return_month": "2024-06",
+      "return_events": 38,
+      "units_returned": 45,
+      "refund_usd": 4704.08
+    },
+    {
+      "return_month": "2024-07",
+      "return_events": 47,
+      "units_returned": 55,
+      "refund_usd": 9435.53
+    },
+    {
+      "return_month": "2024-08",
+      "return_events": 49,
+      "units_returned": 62,
+      "refund_usd": 7879.7
+    },
+    {
+      "return_month": "2024-09",
+      "return_events": 38,
+      "units_returned": 48,
+      "refund_usd": 4637.26
+    },
+    {
+      "return_month": "2024-10",
+      "return_events": 49,
+      "units_returned": 55,
+      "refund_usd": 7000.09
+    },
+    {
+      "return_month": "2024-11",
+      "return_events": 46,
+      "units_returned": 56,
+      "refund_usd": 7409.22
+    },
+    {
+      "return_month": "2024-12",
+      "return_events": 60,
+      "units_returned": 75,
+      "refund_usd": 8404.79
+    },
+    {
+      "return_month": "2025-01",
+      "return_events": 72,
+      "units_returned": 82,
+      "refund_usd": 9966.5
+    },
+    {
+      "return_month": "2025-02",
+      "return_events": 58,
+      "units_returned": 74,
+      "refund_usd": 8778.19
+    },
+    {
+      "return_month": "2025-03",
+      "return_events": 74,
+      "units_returned": 85,
+      "refund_usd": 11815.14
+    },
+    {
+      "return_month": "2025-04",
+      "return_events": 94,
+      "units_returned": 113,
+      "refund_usd": 18296.4
+    },
+    {
+      "return_month": "2025-05",
+      "return_events": 85,
+      "units_returned": 101,
+      "refund_usd": 15354.13
+    },
+    {
+      "return_month": "2025-06",
+      "return_events": 100,
+      "units_returned": 123,
+      "refund_usd": 19330.43
+    },
+    {
+      "return_month": "2025-07",
+      "return_events": 96,
+      "units_returned": 113,
+      "refund_usd": 18212.23
+    },
+    {
+      "return_month": "2025-08",
+      "return_events": 101,
+      "units_returned": 116,
+      "refund_usd": 16055.08
+    },
+    {
+      "return_month": "2025-09",
+      "return_events": 87,
+      "units_returned": 112,
+      "refund_usd": 17769.84
+    },
+    {
+      "return_month": "2025-10",
+      "return_events": 139,
+      "units_returned": 161,
+      "refund_usd": 20445.48
+    },
+    {
+      "return_month": "2025-11",
+      "return_events": 105,
+      "units_returned": 136,
+      "refund_usd": 23836.11
+    },
+    {
+      "return_month": "2025-12",
+      "return_events": 112,
+      "units_returned": 128,
+      "refund_usd": 16941.19
+    },
+    {
+      "return_month": "2026-01",
+      "return_events": 103,
+      "units_returned": 128,
+      "refund_usd": 18310.67
+    },
+    {
+      "return_month": "2026-02",
+      "return_events": 114,
+      "units_returned": 129,
+      "refund_usd": 18467.12
+    },
+    {
+      "return_month": "2026-03",
+      "return_events": 147,
+      "units_returned": 174,
+      "refund_usd": 25072.72
+    },
+    {
+      "return_month": "2026-04",
+      "return_events": 145,
+      "units_returned": 172,
+      "refund_usd": 25192.98
+    },
+    {
+      "return_month": "2026-05",
+      "return_events": 145,
+      "units_returned": 164,
+      "refund_usd": 23051.4
+    },
+    {
+      "return_month": "2026-06",
+      "return_events": 129,
+      "units_returned": 148,
+      "refund_usd": 21382.43
+    },
+    {
+      "return_month": "2026-07",
+      "return_events": 71,
+      "units_returned": 82,
+      "refund_usd": 13143.91
+    }
+  ],
+  "region": [
+    {
+      "shipping_region": "Middle East",
+      "orders": 1933,
+      "units_ordered": 5734,
+      "units_returned": 430,
+      "revenue_usd": 976967.36,
+      "refund_usd": 62811.73,
+      "return_rate_pct": 7.5
+    },
+    {
+      "shipping_region": "Latin America",
+      "orders": 792,
+      "units_ordered": 2356,
+      "units_returned": 170,
+      "revenue_usd": 389190.73,
+      "refund_usd": 27011.25,
+      "return_rate_pct": 7.22
+    },
+    {
+      "shipping_region": "Europe",
+      "orders": 4285,
+      "units_ordered": 12835,
+      "units_returned": 918,
+      "revenue_usd": 2192825.04,
+      "refund_usd": 133467.73,
+      "return_rate_pct": 7.15
+    },
+    {
+      "shipping_region": "North America",
+      "orders": 4020,
+      "units_ordered": 11998,
+      "units_returned": 801,
+      "revenue_usd": 2034275.8,
+      "refund_usd": 112611.81,
+      "return_rate_pct": 6.68
+    },
+    {
+      "shipping_region": "Asia-Pacific",
+      "orders": 2970,
+      "units_ordered": 8861,
+      "units_returned": 563,
+      "revenue_usd": 1493139.24,
+      "refund_usd": 74524.53,
+      "return_rate_pct": 6.35
+    }
+  ],
+  "channel": [
+    {
+      "sales_channel": "Web Store",
+      "orders": 4689,
+      "units_ordered": 13968,
+      "units_returned": 1019,
+      "revenue_usd": 2348812.14,
+      "refund_usd": 145110.98,
+      "return_rate_pct": 7.3
+    },
+    {
+      "sales_channel": "Social Shop",
+      "orders": 1618,
+      "units_ordered": 4869,
+      "units_returned": 331,
+      "revenue_usd": 829463.79,
+      "refund_usd": 43607.06,
+      "return_rate_pct": 6.8
+    },
+    {
+      "sales_channel": "Mobile App",
+      "orders": 5872,
+      "units_ordered": 17419,
+      "units_returned": 1178,
+      "revenue_usd": 2984336.01,
+      "refund_usd": 171130.5,
+      "return_rate_pct": 6.76
+    },
+    {
+      "sales_channel": "Marketplace",
+      "orders": 1821,
+      "units_ordered": 5528,
+      "units_returned": 354,
+      "revenue_usd": 923786.23,
+      "refund_usd": 50578.51,
+      "return_rate_pct": 6.4
+    }
+  ],
+  "condition": [
+    {
+      "item_condition": "Damaged",
+      "restocked": "No",
+      "return_events": 199,
+      "units_returned": 232,
+      "refund_usd": 34358.56
+    },
+    {
+      "item_condition": "Damaged",
+      "restocked": "Yes",
+      "return_events": 366,
+      "units_returned": 445,
+      "refund_usd": 65968.07
+    },
+    {
+      "item_condition": "Opened",
+      "restocked": "No",
+      "return_events": 152,
+      "units_returned": 186,
+      "refund_usd": 25213.14
+    },
+    {
+      "item_condition": "Opened",
+      "restocked": "Yes",
+      "return_events": 215,
+      "units_returned": 259,
+      "refund_usd": 35728.73
+    },
+    {
+      "item_condition": "Resellable",
+      "restocked": "No",
+      "return_events": 550,
+      "units_returned": 657,
+      "refund_usd": 98762.35
+    },
+    {
+      "item_condition": "Resellable",
+      "restocked": "Yes",
+      "return_events": 951,
+      "units_returned": 1103,
+      "refund_usd": 150396.2
+    }
+  ],
+  "five_products": [
+    {
+      "product_id": "PRD-0062",
+      "product_name": "Marlowe Dresse 0062",
+      "category": "Apparel",
+      "subcategory": "Dresses",
+      "brand": "Marlowe",
+      "order_lines": 98,
+      "units_ordered": 136,
+      "units_returned": 30,
+      "return_events": 25,
+      "revenue_usd": 22346.85,
+      "refund_usd": 4988.7,
+      "return_rate_pct": 22.06
+    },
+    {
+      "product_id": "PRD-0028",
+      "product_name": "Solstice Footwear 0028",
+      "category": "Apparel",
+      "subcategory": "Footwear",
+      "brand": "Brightfold",
+      "order_lines": 84,
+      "units_ordered": 126,
+      "units_returned": 26,
+      "return_events": 19,
+      "revenue_usd": 13105.34,
+      "refund_usd": 2585.63,
+      "return_rate_pct": 20.63
+    },
+    {
+      "product_id": "PRD-0263",
+      "product_name": "Vantia Cycling 0263",
+      "category": "Sports",
+      "subcategory": "Cycling",
+      "brand": "Ferrix",
+      "order_lines": 93,
+      "units_ordered": 126,
+      "units_returned": 20,
+      "return_events": 17,
+      "revenue_usd": 45245.79,
+      "refund_usd": 7554.24,
+      "return_rate_pct": 15.87
+    },
+    {
+      "product_id": "PRD-0224",
+      "product_name": "Northline Skincare 0224",
+      "category": "Beauty",
+      "subcategory": "Skincare",
+      "brand": "Kestrel",
+      "order_lines": 78,
+      "units_ordered": 110,
+      "units_returned": 14,
+      "return_events": 10,
+      "revenue_usd": 2834.05,
+      "refund_usd": 367.89,
+      "return_rate_pct": 12.73
+    },
+    {
+      "product_id": "PRD-0120",
+      "product_name": "Northline Accessorie 0120",
+      "category": "Electronics",
+      "subcategory": "Accessories",
+      "brand": "Tanuki",
+      "order_lines": 99,
+      "units_ordered": 137,
+      "units_returned": 5,
+      "return_events": 3,
+      "revenue_usd": 39779.83,
+      "refund_usd": 1451.42,
+      "return_rate_pct": 3.65
+    }
+  ]
+}
